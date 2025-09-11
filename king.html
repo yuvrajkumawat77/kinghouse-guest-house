@@ -1,50 +1,191 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="transition duration-300">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kingsukh Guest House</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>King Sukh Guest House</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-    <header>
-    <div class="container nav">
-      <a class="brand" href="#home" aria-label="Kingsukh Guest House">
-        <div class="logo" aria-hidden="true"></div>
-        <span>Kingsukh Guest House</span>
-      </a>
-      <nav class="menu" aria-label="Primary">
-        <a href="#home" class="active">Home</a>
-        <a href="#about">About</a>
-        <a href="#service">Service</a>
-        <a href="#rooms">Rooms</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="cta">
-        <a href="#" class="btn">Book now</a>
-      </div>
-    </header>
-    <section class="hero" id="home">
-    <div class="container banner">
-      <picture>
-        <img class="img" src="ayodhya.webp" alt=""/>
-      </picture>
-      <div class="overlay"></div>
-      <div class="content">
-        <span class="kicker">Simple-Unique-Friendy</span>
-        <h1 class="headline">Make Yourself At Home In Our Guest House.</h1>
-        <div class="cta-row">
-          <a href="#" class="btn outline">Book Now</a>
+<body class="bg-sandlight text-dark transition duration-300 font-inter">
+  <!-- Header -->
+  <header class="bg-white dark:bg-darknav shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="font-playfair text-3xl">King Sukh Guest House</h1>
+      <nav class="flex items-center space-x-4">
+        <div class="hidden md:flex space-x-4">
+          <a href="#about" class="hover:text-maroon">About</a>
+          <a href="#rooms" class="hover:text-maroon">Rooms</a>
+          <a href="#gallery" class="hover:text-maroon">Gallery</a>
+          <a href="#contact" class="hover:text-maroon">Contact</a>
         </div>
-       <div><img class="img-2" src="out.jpg" alt="">
-        <h3>About us </h3>
-        <h2>The Best Holiday Starts Here!</h2>
-        <p>Embark on a tranquil journey at our Kingsukh Guest House, enveloped by the scenic allure of Biharinath Hill, Baranti Hill, Susunia Hill, Joychandi Hill, Garhpanchkot, Baranti Dam, Maithon Dam, and the captivating Panchat Dam. Revel in the embrace of comfort, relish delightful meals, and unwind in our verdant garden oasis. Your ideal retreat beckons, promising a harmonious blend of nature's beauty and heartfelt hospitality. Explore the hidden gems of Purulia, creating memories that linger long after your stay.</p>
-        <a href="#">Address: Beside Barshal Water Tank, Manpur, Barhanti, West Bengal 723156</a><br>
-        <a href="#">Contact us: +91 9007062180</a></div>
-        <div><h3>our living room</h3>
-        <h5>The Most Memorable Rest Time Starts Here.</h5>
-</div>
+        <button onclick="toggleDarkMode()" class="ml-4 px-3 py-1 border rounded text-sm hover:bg-sandhover dark:hover:bg-gray-600">🌙</button>
+      </nav>
+      <button class="md:hidden" onclick="toggleMenu()">☰</button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden px-4 pb-4 bg-white dark:bg-darknav">
+      <a href="#about" class="block py-2">About</a>
+      <a href="#rooms" class="block py-2">Rooms</a>
+      <a href="#gallery" class="block py-2">Gallery</a>
+      <a href="#contact" class="block py-2">Contact</a>
+  </div>
+  </header>
 
+  <!-- Hero -->
+  <section class="bg-cover bg-center h-[80vh]" style="background-image:url('asserts/header.jpg');">
+    <div class="bg-black bg-opacity-50 h-full w-full flex items-center justify-center">
+      <div class="text-center text-white p-8 rounded hero-fade max-w-2xl">
+        <h2 class="text-5xl font-playfair mb-4">Welcome to King Sukh Guest House</h2>
+        <p class="mb-6 text-lg">Experience authentic Rajasthani hospitality in the heart of Jaipur.</p>
+        <a href="#contact" class="btn-maroon">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 max-w-5xl mx-auto px-4">
+    <div class="md:flex items-center gap-6">
+      <!-- <div class="md:w-1/2">
+        <img src="asserts/out.jpg" alt="Guesthouse" class="rounded shadow-lg">
+      </div> -->
+      <div class="md:w-4/2">
+        <h3 class="text-3xl font-playfair mb-4 text-center">About Us <hr> <br></h3>
+        <h2 class="text-3xl font-semibold">The Best Holidays Start Here! <br> <br></h2>
+        <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+            Embark on a tranquil journey at our Kingsukh Guest House, enveloped by the scenic allure of Biharinath Hill, Baranti Hill, Susunia Hill, Joychandi Hill, Garhpanchkot, Baranti Dam, Maithon Dam, and the captivating Panchat Dam. Revel in the embrace of comfort, relish delightful meals, and unwind in our verdant garden oasis. Your ideal retreat beckons, promising a harmonious blend of nature's beauty and heartfelt hospitality. Explore the hidden gems of Purulia, creating memories that linger long after your stay. <br><br>
+        </p>
+        <h4>
+        <a href="https://maps.app.goo.gl/7wYUEB4tvR7NMHbcA">Address: Beside Barshal Water Tank, Manpur, Barhanti, West Bengal 723156</a>
+        </h4>
+        <h4>
+            <a href="tel:+911234567890"> Contact us: +91 1234567890 </a>
+        </h4>
+              <div class="md:w-3/1">
+        <img src="asserts/out.jpg" alt="Guesthouse" class="h-full w-full">
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section id="rooms" class="py-16 max-w-5xl mx-auto px-4">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-playfair text-center mb-10 section_subheader" >Our Rooms <hr> </h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Sample Room Card -->
+        <div class="room-card bg-grey-700 dark:bg-gray-700 rounded-lg shadow-lg overflow-hiddenmt-4  text-gray-600 dark:text-gray-400">
+          <img src="asserts/small.jpg" alt="Deluxe Room" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h4 class="text-xl font-semibold">Cozy Heaven Room <hr></h4>
+            <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+              Escape to comfort in our Cozy Haven Room, a snug retreat designed for intimate relaxation.
+            </p>
+            <h5 class="text-gray-700 dark:text-gray-300 leading-relaxed">
+              Starting From
+              <span>
+                ₹1000/Night
+              </span>
+            </h5>
+            <a href="#contact" class="btn-maroon mt-4 inline-block text-red-600">Book Now</a>
+          </div>
+        </div>
+        <!-- repeat for other rooms -->
+        <!-- Seconnd Room Card -->
+        <div class="room-card bg-grey-700 dark:bg-gray-700 rounded-lg shadow-lg overflow-hiddenmt-4  text-gray-600 dark:text-gray-400">
+          <img src="asserts/large.jpg" alt="Deluxe Room" class="w-full h-48 object-cover">
+          <div class="p-5">
+            <h4 class="text-xl font-semibold">Spacious Serenity Suite <hr></h4>
+            <p class="text-gray-600 dark:text-gray-300 mt-2">Indulge in luxury and ample space in our Spacious Serenity Suite, where tranquility meets roomy elegance</p>
+            <h5>
+              Starting From
+              <span>
+                ₹1500/Night
+              </span>
+            </h5>
+            <a href="#contact" class="btn-maroon mt-4 inline-block text-red-600">Book Now</a>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-16">
+    <h3 class="text-3xl font-playfair text-center mb-8">Gallery <hr></h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 px-4">
+      <img src="asserts/out.jpg" class="rounded shadow">
+      <img src="asserts/ayodhya.webp" class="rounded shadow">
+      <img src="asserts/large.jpg" class="rounded shadow">
+      <img src="asserts/palash.webp" class="rounded shadow">
+      <img src="asserts/small.jpg" class="rounded shadow">
+      <img src="asserts/baranti.webp" class="rounded shadow">
+      <img src="asserts/recep.jpg" class="rounded shadow">
+      <img src="asserts/flower.jpg" class="rounded shadow">
+      <img src="asserts/room1.jpg" class="rounded shadow">
+      <img src="asserts/mithonDam.webp" class="rounded shadow">
+
+    </div>
+  </section>
+
+  <!-- Amenities -->
+  <section id="amenities" class="bg-sandlight dark:bg-darknav py-16">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h3 class="text-3xl font-playfair mb-6">Services & Amenities <hr></h3>
+      <div class="flex flex-wrap justify-center gap-6">
+        <div class="amenity-item">
+          <div class="icon">🌐</div>
+          <p>Free Wi-Fi</p>
+        </div>
+        <div class="amenity-item">
+          <div class="icon">🌳</div>
+          <p>Garden Courtyard</p>
+        </div>
+        <div class="amenity-item">
+          <div class="icon">🍽️</div>
+          <p>Breakfast Included</p>
+        </div>
+        <!-- more items... -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 max-w-4xl mx-auto px-4">
+    <h3 class="text-3xl font-playfair mb-6 text-center">Contact & Booking <hr></h3>
+    <form onsubmit="handleSubmit(event)" class="grid md:grid-cols-2 gap-4">
+      <input type="text" placeholder="Name" required class="p-3 rounded border">
+      <input type="email" placeholder="Email" required class="p-3 rounded border">
+      <textarea placeholder="Message" rows="5" required class="p-3 rounded border md:col-span-2"></textarea>
+      <button type="submit" class="btn-maroon md:col-span-2">Send Message</button>
+    </form>
+    <p class="mt-4 text-center text-gray-600 dark:text-gray-400">
+      Address: Jaipur, Rajasthan • Phone & Email on request
+    </p>
+  </section>
+<div>
+
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.5017351225647!2d86.85721547510981!3d23.586332378782714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f6e3fdd3ff9ebb%3A0x517a57e3f93c1807!2sKingsukh%20Guest%20House!5e0!3m2!1sen!2sin!4v1705088034844!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+         #document (https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.5017351225647!2d…2sKingsukh%20Guest%20House!5e0!3m2!1sen!2sin!4v1705088034844!5m2!1sen!2sin)
+</iframe>
+</div>
+  <!-- Footer -->
+  <footer class="bg-white dark:bg-darknav text-center py-6">
+    <p>&copy; 2025 King Sukh Guest House. All rights reserved.</p>
+    <div class="socials">
+      <a href="#">
+        <img src="asserts/facebook.png" alt="Facebook" width="20px" height="20px">
+      </a>
+      <a href="https://www.instagram.com/kingsukhguesthouse/" target="_blank">
+       <img src="asserts/instagram.png" alt="instagram" width="20px" height="20px"></a>
+        <a href="#">
+        <img src="asserts/youtube.png" alt="Youtube" width="20px" height="20px"></a>
+      <a href="#" >
+        <img src="asserts/twitter.png" alt="Twitter" width="20px" height="20px">
+      </a>
+</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"> </script>
 </body>
 </html>
